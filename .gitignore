@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Feature files and per-seed outputs are large; keep them out of git.
+data/*.npz
+data/evjepa_feats/
+out/
+logs/
+loopq_jetson/
+a2g_channel_map.json

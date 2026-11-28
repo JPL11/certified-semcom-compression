@@ -1,0 +1,97 @@
+{
+ "device": "jetson-orin-nano",
+ "ep": "CPUExecutionProvider",
+ "ort": "1.29.0",
+ "results": {
+  "rho0.25/ber0.00": {
+   "fp32_max_abs_diff": 2.384185791015625e-06,
+   "qdq_vs_fp32_argmax_agree": 0.9901311970277488,
+   "qdq_vs_i8sim_argmax_agree": 0.9909439219784048,
+   "qdq_top_logit_spearman_vs_fp32": 0.9917058666232884,
+   "err_fp32": 0.24555903866248693,
+   "err_qdq": 0.2462556600487635,
+   "err_i8sim_ref": 0.24474631371183095,
+   "latency_us_per_window_median": 30.03250003530411
+  },
+  "rho0.25/ber0.15": {
+   "fp32_max_abs_diff": 2.384185791015625e-06,
+   "qdq_vs_fp32_argmax_agree": 0.9869964007895042,
+   "qdq_vs_i8sim_argmax_agree": 0.9885057471264368,
+   "qdq_top_logit_spearman_vs_fp32": 0.9993053194762394,
+   "err_fp32": 0.38221293393707184,
+   "err_qdq": 0.3845350052246604,
+   "err_i8sim_ref": 0.381980726808313,
+   "latency_us_per_window_median": 29.60000000484797
+  },
+  "rho0.25/ber0.30": {
+   "fp32_max_abs_diff": 2.1457672119140625e-06,
+   "qdq_vs_fp32_argmax_agree": 0.9822361546499477,
+   "qdq_vs_i8sim_argmax_agree": 0.9840938116800185,
+   "qdq_top_logit_spearman_vs_fp32": 0.9991626842237314,
+   "err_fp32": 0.6369441541855335,
+   "err_qdq": 0.6381051898293277,
+   "err_i8sim_ref": 0.6375246720074307,
+   "latency_us_per_window_median": 31.90400002495153
+  },
+  "rho0.5/ber0.00": {
+   "fp32_max_abs_diff": 4.291534423828125e-06,
+   "qdq_vs_fp32_argmax_agree": 0.9894345756414722,
+   "qdq_vs_i8sim_argmax_agree": 0.9917566469290607,
+   "qdq_top_logit_spearman_vs_fp32": 0.990654211784659,
+   "err_fp32": 0.23371647509578544,
+   "err_qdq": 0.2339486822245443,
+   "err_i8sim_ref": 0.234413096482062,
+   "latency_us_per_window_median": 30.176499990375305
+  },
+  "rho0.5/ber0.15": {
+   "fp32_max_abs_diff": 3.337860107421875e-06,
+   "qdq_vs_fp32_argmax_agree": 0.9876930221757808,
+   "qdq_vs_i8sim_argmax_agree": 0.9903634041565076,
+   "qdq_top_logit_spearman_vs_fp32": 0.9991600690118755,
+   "err_fp32": 0.3120863810518983,
+   "err_qdq": 0.31313131313131315,
+   "err_i8sim_ref": 0.3115058632300012,
+   "latency_us_per_window_median": 29.79250001544642
+  },
+  "rho0.5/ber0.30": {
+   "fp32_max_abs_diff": 2.86102294921875e-06,
+   "qdq_vs_fp32_argmax_agree": 0.9865319865319865,
+   "qdq_vs_i8sim_argmax_agree": 0.9893184720770928,
+   "qdq_top_logit_spearman_vs_fp32": 0.9990372201260819,
+   "err_fp32": 0.6155810983397191,
+   "err_qdq": 0.6173226518054105,
+   "err_i8sim_ref": 0.6150005805178219,
+   "latency_us_per_window_median": 30.304000006253773
+  },
+  "rho1.0/ber0.00": {
+   "fp32_max_abs_diff": 5.245208740234375e-06,
+   "qdq_vs_fp32_argmax_agree": 0.9914083362359224,
+   "qdq_vs_i8sim_argmax_agree": 0.992917682572855,
+   "qdq_top_logit_spearman_vs_fp32": 0.9925258010481349,
+   "err_fp32": 0.23151050737257634,
+   "err_qdq": 0.23058167885754094,
+   "err_i8sim_ref": 0.23162661093695577,
+   "latency_us_per_window_median": 30.048000041915657
+  },
+  "rho1.0/ber0.15": {
+   "fp32_max_abs_diff": 5.245208740234375e-06,
+   "qdq_vs_fp32_argmax_agree": 0.992104957622199,
+   "qdq_vs_i8sim_argmax_agree": 0.9932659932659933,
+   "qdq_top_logit_spearman_vs_fp32": 0.9992356209100515,
+   "err_fp32": 0.2619296412399861,
+   "err_qdq": 0.2628584697550215,
+   "err_i8sim_ref": 0.2614652269824684,
+   "latency_us_per_window_median": 30.049000002918547
+  },
+  "rho1.0/ber0.30": {
+   "fp32_max_abs_diff": 3.4570693969726562e-06,
+   "qdq_vs_fp32_argmax_agree": 0.9847904330662951,
+   "qdq_vs_i8sim_argmax_agree": 0.9854870544525717,
+   "qdq_top_logit_spearman_vs_fp32": 0.9990371700372475,
+   "err_fp32": 0.5827237896203413,
+   "err_qdq": 0.5863230001161036,
+   "err_i8sim_ref": 0.5827237896203413,
+   "latency_us_per_window_median": 30.07999998771993
+  }
+ }
+}

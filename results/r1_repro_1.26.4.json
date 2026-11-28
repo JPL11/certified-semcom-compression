@@ -1,0 +1,4717 @@
+{
+ "variants": [
+  "fp32",
+  "int8",
+  "int4",
+  "bin",
+  "enc_scale_i4",
+  "enc_scale_bin",
+  "enc_imp_i4",
+  "kd_T1",
+  "kd_T15",
+  "kd_T2",
+  "kd_T4",
+  "kd_i2"
+ ],
+ "eps": 0.1,
+ "delta_b": 0.0375,
+ "agg": {
+  "fp32/shipped/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.24696828358208955,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.292578125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "fp32/shipped/knn15": {
+   "payload": {
+    "mean": 0.527363184079602,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.261777052238806,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.306640625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.04477611940298507,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.04477611940298507,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "fp32/shipped/knn05": {
+   "payload": {
+    "mean": 0.6293532338308458,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2520988805970149,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.301953125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "fp32/shipped/mond15": {
+   "payload": {
+    "mean": 0.5416666666666666,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2613106343283582,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.304296875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "fp32/shipped/mond05": {
+   "payload": {
+    "mean": 0.6672885572139303,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.25081623134328357,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.3015625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "fp32/shipped/mondb": {
+   "payload": {
+    "mean": 0.6878109452736318,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.25279850746268656,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.307421875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int8/shipped/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.24381996268656717,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.286328125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int8/shipped/knn15": {
+   "payload": {
+    "mean": 0.5211442786069651,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.26084421641791045,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.303125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int8/shipped/knn05": {
+   "payload": {
+    "mean": 0.6181592039800995,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.251865671641791,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.297265625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int8/shipped/mond15": {
+   "payload": {
+    "mean": 0.5385572139303483,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2621268656716418,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.31484375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int8/shipped/mond05": {
+   "payload": {
+    "mean": 0.6672885572139303,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.253964552238806,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.304296875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int8/shipped/mondb": {
+   "payload": {
+    "mean": 0.679726368159204,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2557136194029851,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.313671875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int8/recal/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.25046641791044777,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.303515625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int8/recal/knn15": {
+   "payload": {
+    "mean": 0.5124378109452736,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.26201026119402987,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.3,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.03731343283582089,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.03731343283582089,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int8/recal/knn05": {
+   "payload": {
+    "mean": 0.6082089552238806,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.25874533582089554,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.303125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int8/recal/mond15": {
+   "payload": {
+    "mean": 0.541044776119403,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2566464552238806,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.294921875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int8/recal/mond05": {
+   "payload": {
+    "mean": 0.6878109452736318,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.25326492537313433,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.309765625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int8/recal/mondb": {
+   "payload": {
+    "mean": 0.6859452736318408,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.24661847014925373,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.292578125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int4/shipped/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.24988339552238806,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.302734375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int4/shipped/knn15": {
+   "payload": {
+    "mean": 0.5304726368159204,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.26434235074626866,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.31640625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int4/shipped/knn05": {
+   "payload": {
+    "mean": 0.6019900497512438,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2560634328358209,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.3078125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int4/shipped/mond15": {
+   "payload": {
+    "mean": 0.5441542288557214,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.26282649253731344,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.309375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int4/shipped/mond05": {
+   "payload": {
+    "mean": 0.6766169154228856,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.25244869402985076,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.308984375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int4/shipped/mondb": {
+   "payload": {
+    "mean": 0.7064676616915423,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2520988805970149,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.310546875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int4/recal/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2494169776119403,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.3046875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int4/recal/knn15": {
+   "payload": {
+    "mean": 0.5422885572139303,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.267607276119403,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.3203125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int4/recal/knn05": {
+   "payload": {
+    "mean": 0.681592039800995,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2562966417910448,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.315625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int4/recal/mond15": {
+   "payload": {
+    "mean": 0.5385572139303483,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.26399253731343286,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.308203125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int4/recal/mond05": {
+   "payload": {
+    "mean": 0.6878109452736318,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2554804104477612,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.31640625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "int4/recal/mondb": {
+   "payload": {
+    "mean": 0.8861940298507462,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.25244869402985076,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.31640625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "bin/shipped/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.3438666044776119,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.54921875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.04477611940298507,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "bin/shipped/knn15": {
+   "payload": {
+    "mean": 0.892412935323383,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.3438666044776119,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.553515625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.04477611940298507,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.04477611940298507,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "bin/shipped/knn05": {
+   "payload": {
+    "mean": 1.0914179104477613,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.33861940298507465,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.533984375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "bin/shipped/mond15": {
+   "payload": {
+    "mean": 1.2033582089552237,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.33931902985074625,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.53515625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "bin/shipped/mond05": {
+   "payload": {
+    "mean": 1.2033582089552237,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.341884328358209,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.544921875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "bin/shipped/mondb": {
+   "payload": {
+    "mean": 1.1971393034825872,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.34095149253731344,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.54140625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.03731343283582089,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.03731343283582089,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "bin/recal/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.34036847014925375,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.53984375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.05223880597014925,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "bin/recal/knn15": {
+   "payload": {
+    "mean": 0.8488805970149254,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.34270055970149255,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.53984375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.03731343283582089,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.03731343283582089,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "bin/recal/knn05": {
+   "payload": {
+    "mean": 0.8675373134328358,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.3436333955223881,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.545703125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.05223880597014925,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.05223880597014925,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "bin/recal/mond15": {
+   "payload": {
+    "mean": 0.8177860696517413,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.34328358208955223,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.548046875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "bin/recal/mond05": {
+   "payload": {
+    "mean": 0.8550995024875623,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.3438666044776119,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.547265625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "bin/recal/mondb": {
+   "payload": {
+    "mean": 0.8550995024875623,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.34036847014925375,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.5359375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_i4/shipped/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2494169776119403,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.301171875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_i4/shipped/knn15": {
+   "payload": {
+    "mean": 0.5348258706467662,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2564132462686567,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.293359375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_i4/shipped/knn05": {
+   "payload": {
+    "mean": 0.6243781094527363,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2583955223880597,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.3109375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_i4/shipped/mond15": {
+   "payload": {
+    "mean": 0.541044776119403,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.26119402985074625,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.301171875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_i4/shipped/mond05": {
+   "payload": {
+    "mean": 0.6672885572139303,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.24953358208955223,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.287109375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_i4/shipped/mondb": {
+   "payload": {
+    "mean": 0.6878109452736318,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.25046641791044777,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.296875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_i4/recal/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2534981343283582,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.31328125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_i4/recal/knn15": {
+   "payload": {
+    "mean": 0.5279850746268656,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2618936567164179,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.308203125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_i4/recal/knn05": {
+   "payload": {
+    "mean": 0.6859452736318408,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2522154850746269,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.3078125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_i4/recal/mond15": {
+   "payload": {
+    "mean": 0.542910447761194,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.25909514925373134,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.298828125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.04477611940298507,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.04477611940298507,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_i4/recal/mond05": {
+   "payload": {
+    "mean": 0.6355721393034827,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.25279850746268656,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.308203125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_i4/recal/mondb": {
+   "payload": {
+    "mean": 0.792910447761194,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.24813432835820895,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.293359375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_bin/shipped/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.24113805970149255,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.278515625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_bin/shipped/knn15": {
+   "payload": {
+    "mean": 0.5080845771144279,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.25734608208955223,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.27734375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.06716417910447761,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.06716417910447761,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_bin/shipped/knn05": {
+   "payload": {
+    "mean": 0.6156716417910447,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.24813432835820895,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.2828125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_bin/shipped/mond15": {
+   "payload": {
+    "mean": 0.5242537313432836,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2603777985074627,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.29375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.05223880597014925,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.05223880597014925,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_bin/shipped/mond05": {
+   "payload": {
+    "mean": 0.6648009950248757,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.24405317164179105,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.276171875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_bin/shipped/mondb": {
+   "payload": {
+    "mean": 0.6716417910447761,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.24463619402985073,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.275,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_bin/recal/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.24440298507462688,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.291796875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_bin/recal/knn15": {
+   "payload": {
+    "mean": 0.5279850746268656,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2560634328358209,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.28359375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.04477611940298507,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.04477611940298507,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_bin/recal/knn05": {
+   "payload": {
+    "mean": 0.7027363184079602,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2416044776119403,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.28203125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_bin/recal/mond15": {
+   "payload": {
+    "mean": 0.5055970149253731,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.25501399253731344,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.28046875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.03731343283582089,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.03731343283582089,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_bin/recal/mond05": {
+   "payload": {
+    "mean": 0.683457711442786,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.24743470149253732,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.28984375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_scale_bin/recal/mondb": {
+   "payload": {
+    "mean": 0.691542288557214,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.24743470149253732,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.290234375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.03731343283582089,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.03731343283582089,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_imp_i4/shipped/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2505830223880597,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.308203125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_imp_i4/shipped/knn15": {
+   "payload": {
+    "mean": 0.7866915422885572,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2534981343283582,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.311328125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_imp_i4/shipped/knn05": {
+   "payload": {
+    "mean": 0.7866915422885572,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.24988339552238806,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.301953125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_imp_i4/shipped/mond15": {
+   "payload": {
+    "mean": 0.7866915422885572,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2543143656716418,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.320703125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_imp_i4/shipped/mond05": {
+   "payload": {
+    "mean": 0.792910447761194,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.253964552238806,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.313671875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_imp_i4/shipped/mondb": {
+   "payload": {
+    "mean": 0.792910447761194,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.24836753731343283,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.3015625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.03731343283582089,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.03731343283582089,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_imp_i4/recal/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2503498134328358,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.30703125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_imp_i4/recal/knn15": {
+   "payload": {
+    "mean": 0.7804726368159204,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.24953358208955223,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.305859375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_imp_i4/recal/knn05": {
+   "payload": {
+    "mean": 0.792910447761194,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2523320895522388,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.312109375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_imp_i4/recal/mond15": {
+   "payload": {
+    "mean": 0.7866915422885572,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.25244869402985076,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.30390625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_imp_i4/recal/mond05": {
+   "payload": {
+    "mean": 0.792910447761194,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.25104944029850745,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.313671875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "enc_imp_i4/recal/mondb": {
+   "payload": {
+    "mean": 0.8177860696517413,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.24638526119402984,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.29453125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T1/shipped/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.26061100746268656,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.317578125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T1/shipped/knn15": {
+   "payload": {
+    "mean": 0.31840796019900497,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.3069029850746269,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.409375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.16417910447761194,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.16417910447761194,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T1/shipped/knn05": {
+   "payload": {
+    "mean": 0.5062189054726368,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2829990671641791,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.343359375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.08955223880597014,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.08955223880597014,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T1/shipped/mond15": {
+   "payload": {
+    "mean": 0.44962686567164184,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.28952891791044777,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.351171875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.09701492537313433,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.09701492537313433,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T1/shipped/mond05": {
+   "payload": {
+    "mean": 0.5055970149253731,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2868470149253731,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.353125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.1044776119402985,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.1044776119402985,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T1/shipped/mondb": {
+   "payload": {
+    "mean": 0.5155472636815921,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.28544776119402987,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.34921875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.08955223880597014,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.08955223880597014,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T1/recal/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.259678171641791,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.31796875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T1/recal/knn15": {
+   "payload": {
+    "mean": 0.5261194029850746,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2751865671641791,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.30703125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T1/recal/knn05": {
+   "payload": {
+    "mean": 0.6293532338308458,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.267607276119403,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.305078125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T1/recal/mond15": {
+   "payload": {
+    "mean": 0.558457711442786,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2732042910447761,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.312890625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T1/recal/mond05": {
+   "payload": {
+    "mean": 0.638681592039801,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2736707089552239,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.318359375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T1/recal/mondb": {
+   "payload": {
+    "mean": 0.6349502487562189,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.27063899253731344,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.316015625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T15/shipped/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.25128264925373134,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.302734375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T15/shipped/knn15": {
+   "payload": {
+    "mean": 0.5634328358208955,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.29326026119402987,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.299609375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.20149253731343283,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.20149253731343283,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T15/shipped/knn05": {
+   "payload": {
+    "mean": 0.6753731343283582,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.287196828358209,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.311328125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.14925373134328357,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.14925373134328357,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T15/shipped/mond15": {
+   "payload": {
+    "mean": 0.6374378109452736,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2994402985074627,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.318359375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.1791044776119403,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.1791044776119403,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T15/shipped/mond05": {
+   "payload": {
+    "mean": 0.6803482587064678,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2829990671641791,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.30546875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.12686567164179105,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.12686567164179105,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T15/shipped/mondb": {
+   "payload": {
+    "mean": 0.6909203980099502,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.277402052238806,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.3015625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.09701492537313433,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.09701492537313433,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T15/recal/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.25326492537313433,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.3109375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T15/recal/knn15": {
+   "payload": {
+    "mean": 0.7381840796019901,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.261660447761194,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.306640625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.05223880597014925,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.05223880597014925,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T15/recal/knn05": {
+   "payload": {
+    "mean": 0.7991293532338308,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.25081623134328357,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.299609375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T15/recal/mond15": {
+   "payload": {
+    "mean": 0.7866915422885572,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2505830223880597,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.2953125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T15/recal/mond05": {
+   "payload": {
+    "mean": 0.7866915422885572,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2540811567164179,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.313671875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T15/recal/mondb": {
+   "payload": {
+    "mean": 0.792910447761194,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2517490671641791,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.299609375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T2/shipped/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.32322761194029853,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.33515625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T2/shipped/knn15": {
+   "payload": {
+    "mean": 0.7052238805970149,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.3416511194029851,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.355859375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.06716417910447761,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.06716417910447761,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T2/shipped/knn05": {
+   "payload": {
+    "mean": 0.7493781094527363,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.326142723880597,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.339453125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T2/shipped/mond15": {
+   "payload": {
+    "mean": 0.7618159203980099,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.3284748134328358,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.341015625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T2/shipped/mond05": {
+   "payload": {
+    "mean": 0.7680348258706468,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.33080690298507465,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.353125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T2/shipped/mondb": {
+   "payload": {
+    "mean": 0.7555970149253731,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.32649253731343286,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.336328125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T2/recal/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.32509328358208955,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.3390625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T2/recal/knn15": {
+   "payload": {
+    "mean": 0.5659203980099502,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.3224113805970149,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.3484375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T2/recal/knn05": {
+   "payload": {
+    "mean": 0.7866915422885572,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.328125,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.34375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T2/recal/mond15": {
+   "payload": {
+    "mean": 0.5441542288557214,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.32509328358208955,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.35390625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T2/recal/mond05": {
+   "payload": {
+    "mean": 0.8053482587064678,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.3275419776119403,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.34375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T2/recal/mondb": {
+   "payload": {
+    "mean": 0.8053482587064678,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.3257929104477612,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.34296875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T4/shipped/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.3109841417910448,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.344140625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T4/shipped/knn15": {
+   "payload": {
+    "mean": 1.0789800995024876,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.31121735074626866,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.3421875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T4/shipped/knn05": {
+   "payload": {
+    "mean": 1.1847014925373136,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.31145055970149255,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.344140625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T4/shipped/mond15": {
+   "payload": {
+    "mean": 1.2046019900497513,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.31156716417910446,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.34453125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T4/shipped/mond05": {
+   "payload": {
+    "mean": 1.2046019900497513,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.3109841417910448,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.3390625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T4/shipped/mondb": {
+   "payload": {
+    "mean": 1.2046019900497513,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.31413246268656714,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.351171875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T4/recal/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.31005130597014924,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.341015625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T4/recal/knn15": {
+   "payload": {
+    "mean": 0.4060945273631841,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.3029384328358209,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.35625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.014925373134328358,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T4/recal/knn05": {
+   "payload": {
+    "mean": 0.5541044776119404,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.30048973880597013,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.348046875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T4/recal/mond15": {
+   "payload": {
+    "mean": 0.5752487562189055,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.29769123134328357,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.337109375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T4/recal/mond05": {
+   "payload": {
+    "mean": 0.5752487562189055,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2986240671641791,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.348046875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.007462686567164179,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_T4/recal/mondb": {
+   "payload": {
+    "mean": 0.5752487562189055,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.29850746268656714,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.3453125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_i2/shipped/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.279267723880597,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.36953125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.029850746268656716,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_i2/shipped/knn15": {
+   "payload": {
+    "mean": 0.08333333333333333,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.3882929104477612,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.561328125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.44029850746268656,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.44029850746268656,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_i2/shipped/knn05": {
+   "payload": {
+    "mean": 0.08706467661691543,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.3822294776119403,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.55078125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.4552238805970149,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.4552238805970149,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_i2/shipped/mond15": {
+   "payload": {
+    "mean": 0.08333333333333333,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.38362873134328357,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.545703125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.41044776119402987,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.41044776119402987,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_i2/shipped/mond05": {
+   "payload": {
+    "mean": 0.25,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.496152052238806,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.563671875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.9104477611940298,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.9104477611940298,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_i2/shipped/mondb": {
+   "payload": {
+    "mean": 0.25,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.49463619402985076,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.5640625,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.9253731343283582,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.9253731343283582,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_i2/recal/fixed_full": {
+   "payload": {
+    "mean": 1.0,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2797341417910448,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.370703125,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.0,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_i2/recal/knn15": {
+   "payload": {
+    "mean": 0.8177860696517413,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.28194962686567165,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.376171875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.04477611940298507,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.04477611940298507,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_i2/recal/knn05": {
+   "payload": {
+    "mean": 0.8426616915422885,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.28218283582089554,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.371484375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.03731343283582089,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.03731343283582089,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_i2/recal/mond15": {
+   "payload": {
+    "mean": 0.7866915422885572,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.2789179104477612,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.35859375,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.022388059701492536,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_i2/recal/mond05": {
+   "payload": {
+    "mean": 0.8302238805970149,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.28428171641791045,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.376171875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.03731343283582089,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.03731343283582089,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  },
+  "kd_i2/recal/mondb": {
+   "payload": {
+    "mean": 0.8488805970149254,
+    "std": NaN
+   },
+   "err": {
+    "mean": 0.28288246268656714,
+    "std": NaN
+   },
+   "err_fade": {
+    "mean": 0.376171875,
+    "std": NaN
+   },
+   "viol": {
+    "mean": 0.03731343283582089,
+    "std": NaN
+   },
+   "unsafe": {
+    "mean": 0.03731343283582089,
+    "std": NaN
+   },
+   "forced": {
+    "mean": 0.0,
+    "std": NaN
+   }
+  }
+ },
+ "per_seed": [
+  {
+   "fp32/shipped/fixed_full": {
+    "payload": 1.0,
+    "err": 0.24696828358208955,
+    "err_fade": 0.292578125,
+    "viol": 0.0,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "fp32/shipped/knn15": {
+    "payload": 0.527363184079602,
+    "err": 0.261777052238806,
+    "err_fade": 0.306640625,
+    "viol": 0.04477611940298507,
+    "unsafe": 0.04477611940298507,
+    "forced": 0.0
+   },
+   "fp32/shipped/knn05": {
+    "payload": 0.6293532338308458,
+    "err": 0.2520988805970149,
+    "err_fade": 0.301953125,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.014925373134328358,
+    "forced": 0.0
+   },
+   "fp32/shipped/mond15": {
+    "payload": 0.5416666666666666,
+    "err": 0.2613106343283582,
+    "err_fade": 0.304296875,
+    "viol": 0.029850746268656716,
+    "unsafe": 0.029850746268656716,
+    "forced": 0.0
+   },
+   "fp32/shipped/mond05": {
+    "payload": 0.6672885572139303,
+    "err": 0.25081623134328357,
+    "err_fade": 0.3015625,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.014925373134328358,
+    "forced": 0.0
+   },
+   "fp32/shipped/mondb": {
+    "payload": 0.6878109452736318,
+    "err": 0.25279850746268656,
+    "err_fade": 0.307421875,
+    "viol": 0.029850746268656716,
+    "unsafe": 0.029850746268656716,
+    "forced": 0.0
+   },
+   "int8/shipped/fixed_full": {
+    "payload": 1.0,
+    "err": 0.24381996268656717,
+    "err_fade": 0.286328125,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "int8/shipped/knn15": {
+    "payload": 0.5211442786069651,
+    "err": 0.26084421641791045,
+    "err_fade": 0.303125,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.014925373134328358,
+    "forced": 0.0
+   },
+   "int8/shipped/knn05": {
+    "payload": 0.6181592039800995,
+    "err": 0.251865671641791,
+    "err_fade": 0.297265625,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.022388059701492536,
+    "forced": 0.0
+   },
+   "int8/shipped/mond15": {
+    "payload": 0.5385572139303483,
+    "err": 0.2621268656716418,
+    "err_fade": 0.31484375,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.014925373134328358,
+    "forced": 0.0
+   },
+   "int8/shipped/mond05": {
+    "payload": 0.6672885572139303,
+    "err": 0.253964552238806,
+    "err_fade": 0.304296875,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.014925373134328358,
+    "forced": 0.0
+   },
+   "int8/shipped/mondb": {
+    "payload": 0.679726368159204,
+    "err": 0.2557136194029851,
+    "err_fade": 0.313671875,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "int8/recal/fixed_full": {
+    "payload": 1.0,
+    "err": 0.25046641791044777,
+    "err_fade": 0.303515625,
+    "viol": 0.0,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "int8/recal/knn15": {
+    "payload": 0.5124378109452736,
+    "err": 0.26201026119402987,
+    "err_fade": 0.3,
+    "viol": 0.03731343283582089,
+    "unsafe": 0.03731343283582089,
+    "forced": 0.0
+   },
+   "int8/recal/knn05": {
+    "payload": 0.6082089552238806,
+    "err": 0.25874533582089554,
+    "err_fade": 0.303125,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.022388059701492536,
+    "forced": 0.0
+   },
+   "int8/recal/mond15": {
+    "payload": 0.541044776119403,
+    "err": 0.2566464552238806,
+    "err_fade": 0.294921875,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.014925373134328358,
+    "forced": 0.0
+   },
+   "int8/recal/mond05": {
+    "payload": 0.6878109452736318,
+    "err": 0.25326492537313433,
+    "err_fade": 0.309765625,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.022388059701492536,
+    "forced": 0.0
+   },
+   "int8/recal/mondb": {
+    "payload": 0.6859452736318408,
+    "err": 0.24661847014925373,
+    "err_fade": 0.292578125,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "int4/shipped/fixed_full": {
+    "payload": 1.0,
+    "err": 0.24988339552238806,
+    "err_fade": 0.302734375,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "int4/shipped/knn15": {
+    "payload": 0.5304726368159204,
+    "err": 0.26434235074626866,
+    "err_fade": 0.31640625,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.022388059701492536,
+    "forced": 0.0
+   },
+   "int4/shipped/knn05": {
+    "payload": 0.6019900497512438,
+    "err": 0.2560634328358209,
+    "err_fade": 0.3078125,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.022388059701492536,
+    "forced": 0.0
+   },
+   "int4/shipped/mond15": {
+    "payload": 0.5441542288557214,
+    "err": 0.26282649253731344,
+    "err_fade": 0.309375,
+    "viol": 0.029850746268656716,
+    "unsafe": 0.029850746268656716,
+    "forced": 0.0
+   },
+   "int4/shipped/mond05": {
+    "payload": 0.6766169154228856,
+    "err": 0.25244869402985076,
+    "err_fade": 0.308984375,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "int4/shipped/mondb": {
+    "payload": 0.7064676616915423,
+    "err": 0.2520988805970149,
+    "err_fade": 0.310546875,
+    "viol": 0.0,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "int4/recal/fixed_full": {
+    "payload": 1.0,
+    "err": 0.2494169776119403,
+    "err_fade": 0.3046875,
+    "viol": 0.0,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "int4/recal/knn15": {
+    "payload": 0.5422885572139303,
+    "err": 0.267607276119403,
+    "err_fade": 0.3203125,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.022388059701492536,
+    "forced": 0.0
+   },
+   "int4/recal/knn05": {
+    "payload": 0.681592039800995,
+    "err": 0.2562966417910448,
+    "err_fade": 0.315625,
+    "viol": 0.0,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "int4/recal/mond15": {
+    "payload": 0.5385572139303483,
+    "err": 0.26399253731343286,
+    "err_fade": 0.308203125,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.022388059701492536,
+    "forced": 0.0
+   },
+   "int4/recal/mond05": {
+    "payload": 0.6878109452736318,
+    "err": 0.2554804104477612,
+    "err_fade": 0.31640625,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.022388059701492536,
+    "forced": 0.0
+   },
+   "int4/recal/mondb": {
+    "payload": 0.8861940298507462,
+    "err": 0.25244869402985076,
+    "err_fade": 0.31640625,
+    "viol": 0.0,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "bin/shipped/fixed_full": {
+    "payload": 1.0,
+    "err": 0.3438666044776119,
+    "err_fade": 0.54921875,
+    "viol": 0.04477611940298507,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "bin/shipped/knn15": {
+    "payload": 0.892412935323383,
+    "err": 0.3438666044776119,
+    "err_fade": 0.553515625,
+    "viol": 0.04477611940298507,
+    "unsafe": 0.04477611940298507,
+    "forced": 0.0
+   },
+   "bin/shipped/knn05": {
+    "payload": 1.0914179104477613,
+    "err": 0.33861940298507465,
+    "err_fade": 0.533984375,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "bin/shipped/mond15": {
+    "payload": 1.2033582089552237,
+    "err": 0.33931902985074625,
+    "err_fade": 0.53515625,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "bin/shipped/mond05": {
+    "payload": 1.2033582089552237,
+    "err": 0.341884328358209,
+    "err_fade": 0.544921875,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.014925373134328358,
+    "forced": 0.0
+   },
+   "bin/shipped/mondb": {
+    "payload": 1.1971393034825872,
+    "err": 0.34095149253731344,
+    "err_fade": 0.54140625,
+    "viol": 0.03731343283582089,
+    "unsafe": 0.03731343283582089,
+    "forced": 0.0
+   },
+   "bin/recal/fixed_full": {
+    "payload": 1.0,
+    "err": 0.34036847014925375,
+    "err_fade": 0.53984375,
+    "viol": 0.05223880597014925,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "bin/recal/knn15": {
+    "payload": 0.8488805970149254,
+    "err": 0.34270055970149255,
+    "err_fade": 0.53984375,
+    "viol": 0.03731343283582089,
+    "unsafe": 0.03731343283582089,
+    "forced": 0.0
+   },
+   "bin/recal/knn05": {
+    "payload": 0.8675373134328358,
+    "err": 0.3436333955223881,
+    "err_fade": 0.545703125,
+    "viol": 0.05223880597014925,
+    "unsafe": 0.05223880597014925,
+    "forced": 0.0
+   },
+   "bin/recal/mond15": {
+    "payload": 0.8177860696517413,
+    "err": 0.34328358208955223,
+    "err_fade": 0.548046875,
+    "viol": 0.029850746268656716,
+    "unsafe": 0.029850746268656716,
+    "forced": 0.0
+   },
+   "bin/recal/mond05": {
+    "payload": 0.8550995024875623,
+    "err": 0.3438666044776119,
+    "err_fade": 0.547265625,
+    "viol": 0.029850746268656716,
+    "unsafe": 0.029850746268656716,
+    "forced": 0.0
+   },
+   "bin/recal/mondb": {
+    "payload": 0.8550995024875623,
+    "err": 0.34036847014925375,
+    "err_fade": 0.5359375,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.014925373134328358,
+    "forced": 0.0
+   },
+   "enc_scale_i4/shipped/fixed_full": {
+    "payload": 1.0,
+    "err": 0.2494169776119403,
+    "err_fade": 0.301171875,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "enc_scale_i4/shipped/knn15": {
+    "payload": 0.5348258706467662,
+    "err": 0.2564132462686567,
+    "err_fade": 0.293359375,
+    "viol": 0.029850746268656716,
+    "unsafe": 0.029850746268656716,
+    "forced": 0.0
+   },
+   "enc_scale_i4/shipped/knn05": {
+    "payload": 0.6243781094527363,
+    "err": 0.2583955223880597,
+    "err_fade": 0.3109375,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.022388059701492536,
+    "forced": 0.0
+   },
+   "enc_scale_i4/shipped/mond15": {
+    "payload": 0.541044776119403,
+    "err": 0.26119402985074625,
+    "err_fade": 0.301171875,
+    "viol": 0.029850746268656716,
+    "unsafe": 0.029850746268656716,
+    "forced": 0.0
+   },
+   "enc_scale_i4/shipped/mond05": {
+    "payload": 0.6672885572139303,
+    "err": 0.24953358208955223,
+    "err_fade": 0.287109375,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.014925373134328358,
+    "forced": 0.0
+   },
+   "enc_scale_i4/shipped/mondb": {
+    "payload": 0.6878109452736318,
+    "err": 0.25046641791044777,
+    "err_fade": 0.296875,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "enc_scale_i4/recal/fixed_full": {
+    "payload": 1.0,
+    "err": 0.2534981343283582,
+    "err_fade": 0.31328125,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "enc_scale_i4/recal/knn15": {
+    "payload": 0.5279850746268656,
+    "err": 0.2618936567164179,
+    "err_fade": 0.308203125,
+    "viol": 0.029850746268656716,
+    "unsafe": 0.029850746268656716,
+    "forced": 0.0
+   },
+   "enc_scale_i4/recal/knn05": {
+    "payload": 0.6859452736318408,
+    "err": 0.2522154850746269,
+    "err_fade": 0.3078125,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.014925373134328358,
+    "forced": 0.0
+   },
+   "enc_scale_i4/recal/mond15": {
+    "payload": 0.542910447761194,
+    "err": 0.25909514925373134,
+    "err_fade": 0.298828125,
+    "viol": 0.04477611940298507,
+    "unsafe": 0.04477611940298507,
+    "forced": 0.0
+   },
+   "enc_scale_i4/recal/mond05": {
+    "payload": 0.6355721393034827,
+    "err": 0.25279850746268656,
+    "err_fade": 0.308203125,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.022388059701492536,
+    "forced": 0.0
+   },
+   "enc_scale_i4/recal/mondb": {
+    "payload": 0.792910447761194,
+    "err": 0.24813432835820895,
+    "err_fade": 0.293359375,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "enc_scale_bin/shipped/fixed_full": {
+    "payload": 1.0,
+    "err": 0.24113805970149255,
+    "err_fade": 0.278515625,
+    "viol": 0.0,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "enc_scale_bin/shipped/knn15": {
+    "payload": 0.5080845771144279,
+    "err": 0.25734608208955223,
+    "err_fade": 0.27734375,
+    "viol": 0.06716417910447761,
+    "unsafe": 0.06716417910447761,
+    "forced": 0.0
+   },
+   "enc_scale_bin/shipped/knn05": {
+    "payload": 0.6156716417910447,
+    "err": 0.24813432835820895,
+    "err_fade": 0.2828125,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.022388059701492536,
+    "forced": 0.0
+   },
+   "enc_scale_bin/shipped/mond15": {
+    "payload": 0.5242537313432836,
+    "err": 0.2603777985074627,
+    "err_fade": 0.29375,
+    "viol": 0.05223880597014925,
+    "unsafe": 0.05223880597014925,
+    "forced": 0.0
+   },
+   "enc_scale_bin/shipped/mond05": {
+    "payload": 0.6648009950248757,
+    "err": 0.24405317164179105,
+    "err_fade": 0.276171875,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "enc_scale_bin/shipped/mondb": {
+    "payload": 0.6716417910447761,
+    "err": 0.24463619402985073,
+    "err_fade": 0.275,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "enc_scale_bin/recal/fixed_full": {
+    "payload": 1.0,
+    "err": 0.24440298507462688,
+    "err_fade": 0.291796875,
+    "viol": 0.0,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "enc_scale_bin/recal/knn15": {
+    "payload": 0.5279850746268656,
+    "err": 0.2560634328358209,
+    "err_fade": 0.28359375,
+    "viol": 0.04477611940298507,
+    "unsafe": 0.04477611940298507,
+    "forced": 0.0
+   },
+   "enc_scale_bin/recal/knn05": {
+    "payload": 0.7027363184079602,
+    "err": 0.2416044776119403,
+    "err_fade": 0.28203125,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.022388059701492536,
+    "forced": 0.0
+   },
+   "enc_scale_bin/recal/mond15": {
+    "payload": 0.5055970149253731,
+    "err": 0.25501399253731344,
+    "err_fade": 0.28046875,
+    "viol": 0.03731343283582089,
+    "unsafe": 0.03731343283582089,
+    "forced": 0.0
+   },
+   "enc_scale_bin/recal/mond05": {
+    "payload": 0.683457711442786,
+    "err": 0.24743470149253732,
+    "err_fade": 0.28984375,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "enc_scale_bin/recal/mondb": {
+    "payload": 0.691542288557214,
+    "err": 0.24743470149253732,
+    "err_fade": 0.290234375,
+    "viol": 0.03731343283582089,
+    "unsafe": 0.03731343283582089,
+    "forced": 0.0
+   },
+   "enc_imp_i4/shipped/fixed_full": {
+    "payload": 1.0,
+    "err": 0.2505830223880597,
+    "err_fade": 0.308203125,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "enc_imp_i4/shipped/knn15": {
+    "payload": 0.7866915422885572,
+    "err": 0.2534981343283582,
+    "err_fade": 0.311328125,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "enc_imp_i4/shipped/knn05": {
+    "payload": 0.7866915422885572,
+    "err": 0.24988339552238806,
+    "err_fade": 0.301953125,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "enc_imp_i4/shipped/mond15": {
+    "payload": 0.7866915422885572,
+    "err": 0.2543143656716418,
+    "err_fade": 0.320703125,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.014925373134328358,
+    "forced": 0.0
+   },
+   "enc_imp_i4/shipped/mond05": {
+    "payload": 0.792910447761194,
+    "err": 0.253964552238806,
+    "err_fade": 0.313671875,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "enc_imp_i4/shipped/mondb": {
+    "payload": 0.792910447761194,
+    "err": 0.24836753731343283,
+    "err_fade": 0.3015625,
+    "viol": 0.03731343283582089,
+    "unsafe": 0.03731343283582089,
+    "forced": 0.0
+   },
+   "enc_imp_i4/recal/fixed_full": {
+    "payload": 1.0,
+    "err": 0.2503498134328358,
+    "err_fade": 0.30703125,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "enc_imp_i4/recal/knn15": {
+    "payload": 0.7804726368159204,
+    "err": 0.24953358208955223,
+    "err_fade": 0.305859375,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.014925373134328358,
+    "forced": 0.0
+   },
+   "enc_imp_i4/recal/knn05": {
+    "payload": 0.792910447761194,
+    "err": 0.2523320895522388,
+    "err_fade": 0.312109375,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.022388059701492536,
+    "forced": 0.0
+   },
+   "enc_imp_i4/recal/mond15": {
+    "payload": 0.7866915422885572,
+    "err": 0.25244869402985076,
+    "err_fade": 0.30390625,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.014925373134328358,
+    "forced": 0.0
+   },
+   "enc_imp_i4/recal/mond05": {
+    "payload": 0.792910447761194,
+    "err": 0.25104944029850745,
+    "err_fade": 0.313671875,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.022388059701492536,
+    "forced": 0.0
+   },
+   "enc_imp_i4/recal/mondb": {
+    "payload": 0.8177860696517413,
+    "err": 0.24638526119402984,
+    "err_fade": 0.29453125,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "kd_T1/shipped/fixed_full": {
+    "payload": 1.0,
+    "err": 0.26061100746268656,
+    "err_fade": 0.317578125,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "kd_T1/shipped/knn15": {
+    "payload": 0.31840796019900497,
+    "err": 0.3069029850746269,
+    "err_fade": 0.409375,
+    "viol": 0.16417910447761194,
+    "unsafe": 0.16417910447761194,
+    "forced": 0.0
+   },
+   "kd_T1/shipped/knn05": {
+    "payload": 0.5062189054726368,
+    "err": 0.2829990671641791,
+    "err_fade": 0.343359375,
+    "viol": 0.08955223880597014,
+    "unsafe": 0.08955223880597014,
+    "forced": 0.0
+   },
+   "kd_T1/shipped/mond15": {
+    "payload": 0.44962686567164184,
+    "err": 0.28952891791044777,
+    "err_fade": 0.351171875,
+    "viol": 0.09701492537313433,
+    "unsafe": 0.09701492537313433,
+    "forced": 0.0
+   },
+   "kd_T1/shipped/mond05": {
+    "payload": 0.5055970149253731,
+    "err": 0.2868470149253731,
+    "err_fade": 0.353125,
+    "viol": 0.1044776119402985,
+    "unsafe": 0.1044776119402985,
+    "forced": 0.0
+   },
+   "kd_T1/shipped/mondb": {
+    "payload": 0.5155472636815921,
+    "err": 0.28544776119402987,
+    "err_fade": 0.34921875,
+    "viol": 0.08955223880597014,
+    "unsafe": 0.08955223880597014,
+    "forced": 0.0
+   },
+   "kd_T1/recal/fixed_full": {
+    "payload": 1.0,
+    "err": 0.259678171641791,
+    "err_fade": 0.31796875,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "kd_T1/recal/knn15": {
+    "payload": 0.5261194029850746,
+    "err": 0.2751865671641791,
+    "err_fade": 0.30703125,
+    "viol": 0.029850746268656716,
+    "unsafe": 0.029850746268656716,
+    "forced": 0.0
+   },
+   "kd_T1/recal/knn05": {
+    "payload": 0.6293532338308458,
+    "err": 0.267607276119403,
+    "err_fade": 0.305078125,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.022388059701492536,
+    "forced": 0.0
+   },
+   "kd_T1/recal/mond15": {
+    "payload": 0.558457711442786,
+    "err": 0.2732042910447761,
+    "err_fade": 0.312890625,
+    "viol": 0.029850746268656716,
+    "unsafe": 0.029850746268656716,
+    "forced": 0.0
+   },
+   "kd_T1/recal/mond05": {
+    "payload": 0.638681592039801,
+    "err": 0.2736707089552239,
+    "err_fade": 0.318359375,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.022388059701492536,
+    "forced": 0.0
+   },
+   "kd_T1/recal/mondb": {
+    "payload": 0.6349502487562189,
+    "err": 0.27063899253731344,
+    "err_fade": 0.316015625,
+    "viol": 0.029850746268656716,
+    "unsafe": 0.029850746268656716,
+    "forced": 0.0
+   },
+   "kd_T15/shipped/fixed_full": {
+    "payload": 1.0,
+    "err": 0.25128264925373134,
+    "err_fade": 0.302734375,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "kd_T15/shipped/knn15": {
+    "payload": 0.5634328358208955,
+    "err": 0.29326026119402987,
+    "err_fade": 0.299609375,
+    "viol": 0.20149253731343283,
+    "unsafe": 0.20149253731343283,
+    "forced": 0.0
+   },
+   "kd_T15/shipped/knn05": {
+    "payload": 0.6753731343283582,
+    "err": 0.287196828358209,
+    "err_fade": 0.311328125,
+    "viol": 0.14925373134328357,
+    "unsafe": 0.14925373134328357,
+    "forced": 0.0
+   },
+   "kd_T15/shipped/mond15": {
+    "payload": 0.6374378109452736,
+    "err": 0.2994402985074627,
+    "err_fade": 0.318359375,
+    "viol": 0.1791044776119403,
+    "unsafe": 0.1791044776119403,
+    "forced": 0.0
+   },
+   "kd_T15/shipped/mond05": {
+    "payload": 0.6803482587064678,
+    "err": 0.2829990671641791,
+    "err_fade": 0.30546875,
+    "viol": 0.12686567164179105,
+    "unsafe": 0.12686567164179105,
+    "forced": 0.0
+   },
+   "kd_T15/shipped/mondb": {
+    "payload": 0.6909203980099502,
+    "err": 0.277402052238806,
+    "err_fade": 0.3015625,
+    "viol": 0.09701492537313433,
+    "unsafe": 0.09701492537313433,
+    "forced": 0.0
+   },
+   "kd_T15/recal/fixed_full": {
+    "payload": 1.0,
+    "err": 0.25326492537313433,
+    "err_fade": 0.3109375,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "kd_T15/recal/knn15": {
+    "payload": 0.7381840796019901,
+    "err": 0.261660447761194,
+    "err_fade": 0.306640625,
+    "viol": 0.05223880597014925,
+    "unsafe": 0.05223880597014925,
+    "forced": 0.0
+   },
+   "kd_T15/recal/knn05": {
+    "payload": 0.7991293532338308,
+    "err": 0.25081623134328357,
+    "err_fade": 0.299609375,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.014925373134328358,
+    "forced": 0.0
+   },
+   "kd_T15/recal/mond15": {
+    "payload": 0.7866915422885572,
+    "err": 0.2505830223880597,
+    "err_fade": 0.2953125,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "kd_T15/recal/mond05": {
+    "payload": 0.7866915422885572,
+    "err": 0.2540811567164179,
+    "err_fade": 0.313671875,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.022388059701492536,
+    "forced": 0.0
+   },
+   "kd_T15/recal/mondb": {
+    "payload": 0.792910447761194,
+    "err": 0.2517490671641791,
+    "err_fade": 0.299609375,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.014925373134328358,
+    "forced": 0.0
+   },
+   "kd_T2/shipped/fixed_full": {
+    "payload": 1.0,
+    "err": 0.32322761194029853,
+    "err_fade": 0.33515625,
+    "viol": 0.0,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "kd_T2/shipped/knn15": {
+    "payload": 0.7052238805970149,
+    "err": 0.3416511194029851,
+    "err_fade": 0.355859375,
+    "viol": 0.06716417910447761,
+    "unsafe": 0.06716417910447761,
+    "forced": 0.0
+   },
+   "kd_T2/shipped/knn05": {
+    "payload": 0.7493781094527363,
+    "err": 0.326142723880597,
+    "err_fade": 0.339453125,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "kd_T2/shipped/mond15": {
+    "payload": 0.7618159203980099,
+    "err": 0.3284748134328358,
+    "err_fade": 0.341015625,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.014925373134328358,
+    "forced": 0.0
+   },
+   "kd_T2/shipped/mond05": {
+    "payload": 0.7680348258706468,
+    "err": 0.33080690298507465,
+    "err_fade": 0.353125,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "kd_T2/shipped/mondb": {
+    "payload": 0.7555970149253731,
+    "err": 0.32649253731343286,
+    "err_fade": 0.336328125,
+    "viol": 0.0,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "kd_T2/recal/fixed_full": {
+    "payload": 1.0,
+    "err": 0.32509328358208955,
+    "err_fade": 0.3390625,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "kd_T2/recal/knn15": {
+    "payload": 0.5659203980099502,
+    "err": 0.3224113805970149,
+    "err_fade": 0.3484375,
+    "viol": 0.029850746268656716,
+    "unsafe": 0.029850746268656716,
+    "forced": 0.0
+   },
+   "kd_T2/recal/knn05": {
+    "payload": 0.7866915422885572,
+    "err": 0.328125,
+    "err_fade": 0.34375,
+    "viol": 0.0,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "kd_T2/recal/mond15": {
+    "payload": 0.5441542288557214,
+    "err": 0.32509328358208955,
+    "err_fade": 0.35390625,
+    "viol": 0.029850746268656716,
+    "unsafe": 0.029850746268656716,
+    "forced": 0.0
+   },
+   "kd_T2/recal/mond05": {
+    "payload": 0.8053482587064678,
+    "err": 0.3275419776119403,
+    "err_fade": 0.34375,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.022388059701492536,
+    "forced": 0.0
+   },
+   "kd_T2/recal/mondb": {
+    "payload": 0.8053482587064678,
+    "err": 0.3257929104477612,
+    "err_fade": 0.34296875,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.014925373134328358,
+    "forced": 0.0
+   },
+   "kd_T4/shipped/fixed_full": {
+    "payload": 1.0,
+    "err": 0.3109841417910448,
+    "err_fade": 0.344140625,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "kd_T4/shipped/knn15": {
+    "payload": 1.0789800995024876,
+    "err": 0.31121735074626866,
+    "err_fade": 0.3421875,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "kd_T4/shipped/knn05": {
+    "payload": 1.1847014925373136,
+    "err": 0.31145055970149255,
+    "err_fade": 0.344140625,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.014925373134328358,
+    "forced": 0.0
+   },
+   "kd_T4/shipped/mond15": {
+    "payload": 1.2046019900497513,
+    "err": 0.31156716417910446,
+    "err_fade": 0.34453125,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "kd_T4/shipped/mond05": {
+    "payload": 1.2046019900497513,
+    "err": 0.3109841417910448,
+    "err_fade": 0.3390625,
+    "viol": 0.0,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "kd_T4/shipped/mondb": {
+    "payload": 1.2046019900497513,
+    "err": 0.31413246268656714,
+    "err_fade": 0.351171875,
+    "viol": 0.0,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "kd_T4/recal/fixed_full": {
+    "payload": 1.0,
+    "err": 0.31005130597014924,
+    "err_fade": 0.341015625,
+    "viol": 0.0,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "kd_T4/recal/knn15": {
+    "payload": 0.4060945273631841,
+    "err": 0.3029384328358209,
+    "err_fade": 0.35625,
+    "viol": 0.014925373134328358,
+    "unsafe": 0.014925373134328358,
+    "forced": 0.0
+   },
+   "kd_T4/recal/knn05": {
+    "payload": 0.5541044776119404,
+    "err": 0.30048973880597013,
+    "err_fade": 0.348046875,
+    "viol": 0.0,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "kd_T4/recal/mond15": {
+    "payload": 0.5752487562189055,
+    "err": 0.29769123134328357,
+    "err_fade": 0.337109375,
+    "viol": 0.0,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "kd_T4/recal/mond05": {
+    "payload": 0.5752487562189055,
+    "err": 0.2986240671641791,
+    "err_fade": 0.348046875,
+    "viol": 0.007462686567164179,
+    "unsafe": 0.007462686567164179,
+    "forced": 0.0
+   },
+   "kd_T4/recal/mondb": {
+    "payload": 0.5752487562189055,
+    "err": 0.29850746268656714,
+    "err_fade": 0.3453125,
+    "viol": 0.0,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "kd_i2/shipped/fixed_full": {
+    "payload": 1.0,
+    "err": 0.279267723880597,
+    "err_fade": 0.36953125,
+    "viol": 0.029850746268656716,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "kd_i2/shipped/knn15": {
+    "payload": 0.08333333333333333,
+    "err": 0.3882929104477612,
+    "err_fade": 0.561328125,
+    "viol": 0.44029850746268656,
+    "unsafe": 0.44029850746268656,
+    "forced": 0.0
+   },
+   "kd_i2/shipped/knn05": {
+    "payload": 0.08706467661691543,
+    "err": 0.3822294776119403,
+    "err_fade": 0.55078125,
+    "viol": 0.4552238805970149,
+    "unsafe": 0.4552238805970149,
+    "forced": 0.0
+   },
+   "kd_i2/shipped/mond15": {
+    "payload": 0.08333333333333333,
+    "err": 0.38362873134328357,
+    "err_fade": 0.545703125,
+    "viol": 0.41044776119402987,
+    "unsafe": 0.41044776119402987,
+    "forced": 0.0
+   },
+   "kd_i2/shipped/mond05": {
+    "payload": 0.25,
+    "err": 0.496152052238806,
+    "err_fade": 0.563671875,
+    "viol": 0.9104477611940298,
+    "unsafe": 0.9104477611940298,
+    "forced": 0.0
+   },
+   "kd_i2/shipped/mondb": {
+    "payload": 0.25,
+    "err": 0.49463619402985076,
+    "err_fade": 0.5640625,
+    "viol": 0.9253731343283582,
+    "unsafe": 0.9253731343283582,
+    "forced": 0.0
+   },
+   "kd_i2/recal/fixed_full": {
+    "payload": 1.0,
+    "err": 0.2797341417910448,
+    "err_fade": 0.370703125,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.0,
+    "forced": 0.0
+   },
+   "kd_i2/recal/knn15": {
+    "payload": 0.8177860696517413,
+    "err": 0.28194962686567165,
+    "err_fade": 0.376171875,
+    "viol": 0.04477611940298507,
+    "unsafe": 0.04477611940298507,
+    "forced": 0.0
+   },
+   "kd_i2/recal/knn05": {
+    "payload": 0.8426616915422885,
+    "err": 0.28218283582089554,
+    "err_fade": 0.371484375,
+    "viol": 0.03731343283582089,
+    "unsafe": 0.03731343283582089,
+    "forced": 0.0
+   },
+   "kd_i2/recal/mond15": {
+    "payload": 0.7866915422885572,
+    "err": 0.2789179104477612,
+    "err_fade": 0.35859375,
+    "viol": 0.022388059701492536,
+    "unsafe": 0.022388059701492536,
+    "forced": 0.0
+   },
+   "kd_i2/recal/mond05": {
+    "payload": 0.8302238805970149,
+    "err": 0.28428171641791045,
+    "err_fade": 0.376171875,
+    "viol": 0.03731343283582089,
+    "unsafe": 0.03731343283582089,
+    "forced": 0.0
+   },
+   "kd_i2/recal/mondb": {
+    "payload": 0.8488805970149254,
+    "err": 0.28288246268656714,
+    "err_fade": 0.376171875,
+    "viol": 0.03731343283582089,
+    "unsafe": 0.03731343283582089,
+    "forced": 0.0
+   }
+  }
+ ],
+ "runtime_s": 202.0
+}
